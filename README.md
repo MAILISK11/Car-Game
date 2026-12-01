@@ -19,16 +19,28 @@ This is a screenshot from the actual game:
 4. Survive
 
 ## Game Features:
-Keyboard king (+2) {keys control Player car}\n
-Level up (+4) {difficulty increases with time}\n
-Points r us (+2) {score displayed in top right}\n
-Over achiever (+4) {highscore saved}\n
-Tick tock (+2) {score increases with time}\n
-Fancy fonts (+1) {Font for Menu screens}\n
-Shifting screens (+2) {Start menu and Crash screen}\n
-Walls are hard (+4) {can not go off road}\n
-Multiplayer (+4) {multiplayer option}\n
-Sound blaster (+2) {start sound and crash sound}\n
-Musak (+2) {tokyo drift}\n
-Looking Weak (+4) {fireball when crashing}\n
-Main Menu (+3) {choose player count at starting screen}\n
+Keyboard king (+2) {keys control Player car}
+
+Level up (+4) {difficulty increases with time}
+
+Points r us (+2) {score displayed in top right}
+
+Over achiever (+4) {highscore saved}
+
+Tick tock (+2) {score increases with time}
+
+Fancy fonts (+1) {Font for Menu screens}
+
+Shifting screens (+2) {Start menu and Crash screen}
+
+Walls are hard (+4) {can not go off road}
+
+Multiplayer (+4) {multiplayer option}
+
+Sound blaster (+2) {start sound and crash sound}
+
+Musak (+2) {tokyo drift}
+
+Looking Weak (+4) {fireball when crashing}
+
+Main Menu (+3) {choose player count at starting screen}
