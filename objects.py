@@ -55,6 +55,9 @@ class MainCar():#settings for main cars
         self.sprite = pygame.image.load(r'kenney_pixel-vehicle-pack\PNG\Cars\suv_military.png')
         self.image.blit(self.sprite,(0,0))
         self.image = pygame.transform.rotozoom(self.image, 0, 1)
+        if self.player==2:
+            self.y=-100
+
 
 
 
